@@ -1,4 +1,4 @@
-# File Integrity Monitoring System
+# File Integrity Monitor
 
 A simple Python File Integrity Monitoring (FIM) tool that detects **modified**, **newly created**, and **deleted** files in any selected directory using **SHA-256** cryptographic hashing.
 
